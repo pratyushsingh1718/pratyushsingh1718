@@ -1,4 +1,104 @@
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=24&pause=1500&color=58A6FF&center=true&vCenter=true&width=700&lines=Pratyush+Singh;Building+AI+Systems;DSA+%7C+ML+%7C+DL;Learning+Something+New+Every+Day" />
+</p>
 <div align="center">
+
+# Pratyush Singh
+
+### Building AI Systems
+
+B.Tech Student @ KIET Group of Institutions
+
+</div>
+
+---
+
+```yaml
+name: Pratyush Singh
+
+role: AI Engineer in Progress
+
+education:
+  - B.Tech, KIET Group of Institutions
+
+focus:
+  - Data Structures & Algorithms
+  - Machine Learning
+  - Deep Learning
+  - AI Systems
+
+currently_building:
+  - AI Placement Copilot
+
+currently_learning:
+  - LLM Engineering
+  - Backend Development
+
+goal:
+  - AI Engineer
+```
+
+---
+
+## Projects
+
+### AI Placement Copilot
+AI-powered platform for placement preparation, interview practice, and career guidance.
+
+### Fake Review Detection
+Machine learning system for detecting fake product reviews using NLP techniques.
+
+### AI Support Bot
+Intelligent chatbot for automated support and query handling.
+
+---
+
+## Stack
+
+```text
+Languages
+├── Python
+├── C++
+└── JavaScript
+
+AI / ML
+├── NumPy
+├── Pandas
+└── Scikit-Learn
+
+Development
+├── HTML
+├── CSS
+├── Next.js
+├── Git
+└── GitHub
+```
+
+---
+
+## Current Focus
+
+- Solving DSA consistently
+- Building real-world AI projects
+- Learning system design fundamentals
+- Exploring LLMs and AI agents
+
+---
+
+## 2026 Goals
+
+- 300+ LeetCode problems
+- Strong DSA foundation
+- Deploy multiple AI projects
+- Secure an AI / Software Engineering internship
+
+---
+
+<div align="center">
+
+*"Consistency compounds."*
+
+</div><div align="center">
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=30&pause=1000&color=58A6FF&center=true&vCenter=true&width=900&lines=Hi+👋,+I'm+Pratyush+Singh;AI+Engineer+in+Progress+🚀;DSA+%7C+Machine+Learning+%7C+Deep+Learning;Building+Real+World+AI+Projects" />
 
