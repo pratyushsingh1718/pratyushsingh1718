@@ -1,16 +1,46 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**pratyushsingh1718/pratyushsingh1718** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Pratyush Singh
 
-Here are some ideas to get you started:
+### AI Engineer in Progress 🚀
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+B.Tech @ KIET Group of Institutions
+
+DSA • Machine Learning • Deep Learning • Full Stack
+
+</div>
+
+---
+
+## About Me
+
+- 🌱 Currently learning DSA, ML and DL
+- 🤖 Building AI Placement Copilot
+- 💻 Interested in AI Systems
+- 🎯 Goal: AI Engineer
+
+---
+
+## Tech Stack
+
+Python • C++ • JavaScript
+
+NumPy • Pandas • Scikit-Learn
+
+HTML • CSS • Next.js
+
+---
+
+## Featured Projects
+
+### AI Placement Copilot
+
+AI-powered placement preparation assistant.
+
+### Fake Review Detection
+
+Machine Learning project for detecting fake reviews.
+
+### AI Support Bot
+
+NLP chatbot built using Python.
